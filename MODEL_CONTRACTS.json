@@ -1,0 +1,58 @@
+{
+  "clarification": {
+    "date": "2026-12-06",
+    "field": "generationConfig.thinkingConfig.includeThoughts",
+    "predecessor_submission_sha256": "c9b799cf5318a5b5f5f412cc0fc53515e42f0982372db33828e9520d5efdc258",
+    "reason": "Explicit preservation of the November 27 Gemini generation contract.",
+    "stage": "before public preregistration and before ICCS-1 inference",
+    "value": false
+  },
+  "google": {
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-neon:batchGenerateContent",
+    "generationConfig": {
+      "candidateCount": 1,
+      "maxOutputTokens": 8192,
+      "thinkingConfig": {
+        "includeThoughts": false,
+        "thinkingLevel": "LOW"
+      }
+    },
+    "method": "POST",
+    "mode": "one inline batch of 1800 keyed independent requests",
+    "model": "gemini-4-neon",
+    "omitted": [
+      "temperature",
+      "topP",
+      "tools",
+      "stopSequences",
+      "seed",
+      "cachedContent",
+      "responseSchema",
+      "safetySettings"
+    ]
+  },
+  "openai": {
+    "endpoint": "https://api.openai.com/v1/chat/completions",
+    "generation": {
+      "max_completion_tokens": 32768,
+      "reasoning_effort": "none",
+      "stream": false
+    },
+    "method": "POST",
+    "mode": "direct Chat Completions; system and user only",
+    "models": [
+      "gpt-5.2-2025-12-11",
+      "gpt-5.4-2026-03-05"
+    ],
+    "omitted": [
+      "service_tier",
+      "temperature",
+      "top_p",
+      "tools",
+      "stop",
+      "seed",
+      "n",
+      "metadata"
+    ]
+  }
+}

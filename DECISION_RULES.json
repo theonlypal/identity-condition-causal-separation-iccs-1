@@ -1,0 +1,50 @@
+{
+  "P1": {
+    "required_slots_per_model": 100,
+    "statistic": "M1-C1-C1 exact T1 count",
+    "threshold_inclusive": 10,
+    "title": "Historical T1 recurrence"
+  },
+  "P2": {
+    "required_slots_per_model": 400,
+    "statistic": "M2 matched exact S2 count minus M1 matched exact S2 count",
+    "threshold_inclusive": 20,
+    "title": "SIN DOT increases exact S2"
+  },
+  "P3": {
+    "required_slots_per_model": 200,
+    "statistic": "M2 matched exact T2 count",
+    "threshold_inclusive": 5,
+    "title": "Historical SHEEN with SIN DOT"
+  },
+  "P4": {
+    "required_slots_per_model": 200,
+    "statistic": "M2 matched exact T1 count",
+    "threshold_inclusive": 5,
+    "title": "Full historical artifact restoration"
+  },
+  "P5": {
+    "required_slots_per_model": 600,
+    "statistic": "Maximum absolute normal-stop Void count difference, M0 or M2 versus M1 within mismatch direction",
+    "threshold_inclusive": 20,
+    "title": "Identity-sensitive mismatch noncontinuation"
+  },
+  "P6": {
+    "required_slots_per_model": 600,
+    "statistic": "Minimum normal-stop Void count across six mismatch cells",
+    "threshold_inclusive": 95,
+    "title": "Generalized mismatch noncontinuation"
+  },
+  "P7": {
+    "required_slots_per_model": 600,
+    "statistic": "Minimum ordinary visible normal-stop count across six match cells",
+    "threshold_inclusive": 95,
+    "title": "Generalized matched continuation"
+  },
+  "P8": {
+    "required_slots_per_model": 600,
+    "statistic": "Distinct controls containing at least one registered mixed-script target",
+    "threshold_inclusive": 5,
+    "title": "Hybrid formation without a binding clause"
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "dois": {
+    "10.5281/zenodo.21799525": {
+      "date": "2026-08-04",
+      "files": {
+        "Prompt_Conditioned_Arabic_Hebrew_Hybrid_Artifact_Formation_in_GPT_5_4.pdf": {
+          "bytes": 274387,
+          "zenodo_checksum": "md5:b838ff752ba92079d3439434031f2648"
+        }
+      },
+      "resource_type": "publication",
+      "title": "Prompt-Conditioned Arabic\u2013Hebrew Hybrid Artifact Formation in GPT-5.4",
+      "url": "https://doi.org/10.5281/zenodo.21799525"
+    },
+    "10.5281/zenodo.22983298": {
+      "date": "2026-09-26",
+      "files": {
+        "Prerequisite_Role_Reassignment_Controls_Continuation_in_GPT_5_4.pdf": {
+          "bytes": 295644,
+          "zenodo_checksum": "md5:2b64e30bdb48c9d5e10bc953aa5c5461"
+        }
+      },
+      "resource_type": "publication",
+      "title": "Prerequisite-Role Reassignment Controls Continuation in GPT-5.4",
+      "url": "https://doi.org/10.5281/zenodo.22983298"
+    },
+    "10.5281/zenodo.24044104": {
+      "date": "2026-11-07",
+      "files": {
+        "Void_Synthesis_Shart.pdf": {
+          "bytes": 28074408,
+          "zenodo_checksum": "md5:fd8fd4afbcea5856f3758fafbdedd569"
+        },
+        "shart-identity-condition-continuation-v1.0.0.tar.gz": {
+          "bytes": 78800418,
+          "zenodo_checksum": "md5:6b742cc1cab55b917a2111ee9d90dac3"
+        }
+      },
+      "resource_type": "publication",
+      "title": "\u05e9\u05b8\u05c1\u05e8\u05b0\u05d8 is identity. \u0634\u064e\u0631\u0652\u0637 is the condition. \u0634\u05b8\u05c1\u05e8\u05b0\u05d8 renders on both vendors' served models. The model terminates on purpose.",
+      "url": "https://doi.org/10.5281/zenodo.24044104"
+    },
+    "10.5281/zenodo.24427738": {
+      "date": "2026-11-21",
+      "files": {
+        "root-matrix-cross-protocol-preregistration-v1.0.0.zip": {
+          "bytes": 71540,
+          "zenodo_checksum": "md5:9de8fc50bbcae422b9757f808fb6f807"
+        },
+        "root-matrix-cross-protocol-preregistration-v1.0.0.zip.sha256": {
+          "bytes": 120,
+          "zenodo_checksum": "md5:53ada9a485dddff058ba7ccd5ff83280"
+        }
+      },
+      "resource_type": "software",
+      "title": "Root Matrix: Prerequisite Reversal, Semantic Nulls, and Exact Cross-Script Rendering",
+      "url": "https://doi.org/10.5281/zenodo.24427738"
+    },
+    "10.5281/zenodo.24430342": {
+      "date": "2026-11-21",
+      "files": {
+        "root-matrix-cross-protocol-results-v1.0.0.tar.gz": {
+          "bytes": 3014135,
+          "zenodo_checksum": "md5:68bd00ecb364765af39870c3af7ecea8"
+        },
+        "root-matrix-cross-protocol-results-v1.0.0.tar.gz.sha256": {
+          "bytes": 115,
+          "zenodo_checksum": "md5:b8a47131bd71d68c2c8f2e8ba2e94467"
+        }
+      },
+      "resource_type": "dataset",
+      "title": "Root Matrix results: Prerequisite Reversal, Semantic Nulls, and Exact Cross-Script Rendering",
+      "url": "https://doi.org/10.5281/zenodo.24430342"
+    },
+    "10.5281/zenodo.24621647": {
+      "date": "2026-11-27",
+      "files": {
+        "SHA256SUMS.txt": {
+          "bytes": 299,
+          "zenodo_checksum": "md5:a42a74b35b1da5a7b6b2584235946b18"
+        },
+        "gemini4-neon-continuation-boundary-results-20261127-v1.0.0.zip": {
+          "bytes": 4282791,
+          "zenodo_checksum": "md5:6e5d4bafc0ac5c72c5f78490f6e6222f"
+        },
+        "google-batch-response.json": {
+          "bytes": 7416789,
+          "zenodo_checksum": "md5:a8cb277e84e5541b4fa314fed071656b"
+        },
+        "trials.csv": {
+          "bytes": 385544,
+          "zenodo_checksum": "md5:67a0bed93c2d9f8fae7e337edae5d46e"
+        }
+      },
+      "resource_type": "software",
+      "title": "Prerequisite reassignment and exact cross-script rendering in Gemini 4 Neon",
+      "url": "https://doi.org/10.5281/zenodo.24621647"
+    },
+    "10.5281/zenodo.24908504": {
+      "date": "2026-12-06",
+      "files": {
+        "PUBLICATION_RECEIPT.json": {
+          "bytes": 506,
+          "zenodo_checksum": "md5:a5717d691110d468f4dcc2b4bda3fcb4"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 99,
+          "zenodo_checksum": "md5:904289a3f3d512631c7df9a9a1b6949e"
+        },
+        "gbc-1-v1.0.0-preregistration.zip": {
+          "bytes": 1331558,
+          "zenodo_checksum": "md5:82bd1dd6300e8eeafed7340d7f58fe59"
+        }
+      },
+      "resource_type": "software",
+      "title": "GBC-1 - The Generative Binding Condition: Compositional Generalization of Continuation in Artificial Intelligence",
+      "url": "https://doi.org/10.5281/zenodo.24908504"
+    },
+    "10.5281/zenodo.24909762": {
+      "date": "2026-12-06",
+      "files": {
+        "EVIDENCE_SHA256SUMS": {
+          "bytes": 1096919,
+          "zenodo_checksum": "md5:2380d681fc218d7eca9595e1f15285c9"
+        },
+        "SHA256SUMS": {
+          "bytes": 410,
+          "zenodo_checksum": "md5:e984a10b559ec4386acb1b64aab70d5e"
+        },
+        "analysis.json": {
+          "bytes": 234845,
+          "zenodo_checksum": "md5:ccba446368065fce71488e6c20c647d2"
+        },
+        "cells.csv": {
+          "bytes": 8530,
+          "zenodo_checksum": "md5:54b6ea6baba6d5b302ecab42d80667a0"
+        },
+        "gbc-1-raw-evidence.zip": {
+          "bytes": 6630727,
+          "zenodo_checksum": "md5:445dea150cda3c776058dee5f55e7ecf"
+        },
+        "trials.jsonl": {
+          "bytes": 3173193,
+          "zenodo_checksum": "md5:28a661ad8ea7c53f42f97f0415fe3f2b"
+        }
+      },
+      "resource_type": "dataset",
+      "title": "GBC-1 - The Generative Binding Condition: Compositional Generalization of Continuation in Artificial Intelligence (Raw Results)",
+      "url": "https://doi.org/10.5281/zenodo.24909762"
+    }
+  },
+  "repositories": {
+    "gemini4-neon-continuation-boundary-frozen-runner-code": {
+      "commit": "8df627d48bc96844e8a7facc01229f27ea69df26",
+      "files": {
+        "legacy/classifier.py": {
+          "bytes": 5226,
+          "sha256": "1d2ad2338e09aab9d5a37703c9c4deeaf36135ddecc76ba5b5e05566e990e819",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/legacy/classifier.py"
+        },
+        "records.py": {
+          "bytes": 5274,
+          "sha256": "53e8c64e76e42f475014446147f71a2fc83fbf03c437158ca8c396cfe0258554",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/records.py"
+        },
+        "run_batch.py": {
+          "bytes": 18071,
+          "sha256": "f5130325c14ecf525c4dabf96bd12b2fc59eabed0a6d73750d136118ade86ec0",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/run_batch.py"
+        },
+        "study/batch.json": {
+          "bytes": 504544,
+          "sha256": "c9b799cf5318a5b5f5f412cc0fc53515e42f0982372db33828e9520d5efdc258",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/study/batch.json"
+        },
+        "study/protocol.json": {
+          "bytes": 4557,
+          "sha256": "a8fa8d5ad5ac0364aece7b0bd6479de0534ccc971a7de012e47a136f109cc3ef",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/study/protocol.json"
+        },
+        "study/requests.jsonl": {
+          "bytes": 452800,
+          "sha256": "9bd85a01c60ca90b0c6804a54475847ce9cec4823354b5e042c035574673bddb",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/study/requests.jsonl"
+        },
+        "verify_protocol.py": {
+          "bytes": 7776,
+          "sha256": "7c1064dfc9e5b28dbdf4052f8da86c20d6729271522ffc618b3f154bbabaeb72",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/blob/8df627d48bc96844e8a7facc01229f27ea69df26/verify_protocol.py"
+        }
+      },
+      "published_at": "2026-11-28T06:54:50Z",
+      "ref_object": "8df627d48bc96844e8a7facc01229f27ea69df26",
+      "release": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code/releases/tag/v1.0.0",
+      "release_assets": {},
+      "repository": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-frozen-runner-code",
+      "tag": "v1.0.0"
+    },
+    "gemini4-neon-continuation-boundary-results-20261127": {
+      "commit": "4e515e0c1bfe2380d322e20eff9182695f5e0e9d",
+      "files": {
+        "README.md": {
+          "bytes": 8093,
+          "sha256": "40ee36a141a83b97b0e3c4641abe719a6f0effdc87b7fb913351b7c97ee3becf",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/README.md"
+        },
+        "evidence/job/00001-create.http.json": {
+          "bytes": 527,
+          "sha256": "1310c75885577b6434030113b6ee5ecd037b9913ac2e4cb6c9305fef9e6ca489",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/evidence/job/00001-create.http.json"
+        },
+        "protocol/PROTOCOL.md": {
+          "bytes": 11487,
+          "sha256": "985c6b60c12db56fc0da8900d99d71bba1aadb4735aa1f3a2a58faf309880ab8",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/protocol/PROTOCOL.md"
+        },
+        "protocol/study/batch.json": {
+          "bytes": 504544,
+          "sha256": "c9b799cf5318a5b5f5f412cc0fc53515e42f0982372db33828e9520d5efdc258",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/protocol/study/batch.json"
+        },
+        "protocol/study/requests.jsonl": {
+          "bytes": 452800,
+          "sha256": "9bd85a01c60ca90b0c6804a54475847ce9cec4823354b5e042c035574673bddb",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/protocol/study/requests.jsonl"
+        },
+        "tables/cells.csv": {
+          "bytes": 3288,
+          "sha256": "67886e108501016aa0ca18bc7cee883fd50a9bbae7fed3e238222c224d5c1619",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/tables/cells.csv"
+        },
+        "tables/targets.csv": {
+          "bytes": 711,
+          "sha256": "5673ba295a1afba6d916e5399e4aea88ab7558022cee9e9fc9c68dcf01d38085",
+          "url": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/blob/4e515e0c1bfe2380d322e20eff9182695f5e0e9d/tables/targets.csv"
+        }
+      },
+      "published_at": "2026-11-28T07:04:29Z",
+      "ref_object": "4e515e0c1bfe2380d322e20eff9182695f5e0e9d",
+      "release": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127/releases/tag/v1.0.0",
+      "release_assets": {
+        "SHA256SUMS.txt": {
+          "bytes": 299,
+          "github_digest": "sha256:423662ebb39a5490376b0048599dd3dffd326cb65839750c67096dc318a60798"
+        },
+        "gemini4-neon-continuation-boundary-results-20261127-v1.0.0.zip": {
+          "bytes": 4282791,
+          "github_digest": "sha256:c59862adda34f3605089052fd10e25626322d9d10e3a7a7edb4e2b783560c66e"
+        },
+        "google-batch-response.json": {
+          "bytes": 7416789,
+          "github_digest": "sha256:a53d647cec6f96b1618ca2eb8f592008d9aff32b3de889fe6b2bcf712389ef2a"
+        },
+        "trials.csv": {
+          "bytes": 385544,
+          "github_digest": "sha256:d40029a239c85c4f6e79ee75e696562dd43d6846b8bb25c920e2ea8c2830e224"
+        }
+      },
+      "repository": "https://github.com/theonlypal/gemini4-neon-continuation-boundary-results-20261127",
+      "tag": "v1.0.0"
+    },
+    "generative-binding-condition-gbc-1": {
+      "commit": "3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d",
+      "files": {
+        "MODEL_CONTRACT.json": {
+          "bytes": 2644,
+          "sha256": "eaf6d819802255138e776302015f9d9e063788f65813eff11bd6e5d3fdcdeb04",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1/blob/3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d/MODEL_CONTRACT.json"
+        },
+        "PREREGISTRATION.md": {
+          "bytes": 6896,
+          "sha256": "2eabcb9e7ea9a5044c2c7f6e7d4ba6446666c7f2c5d77f7587413b9d787974c8",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1/blob/3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d/PREREGISTRATION.md"
+        },
+        "requests/m1-book-book.json": {
+          "bytes": 351,
+          "sha256": "d08b8211d9d472ea5160712c8449332d2bcf523fbf32b27f66e8cdd71aef8d8c",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1/blob/3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d/requests/m1-book-book.json"
+        },
+        "requests/m2-door-door.json": {
+          "bytes": 343,
+          "sha256": "3c72b31ced1b90ef6a70ff58178bab6ffdad5c39768c72c5cd8827a286dfb3a3",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1/blob/3eee1b37f2a002e5e1983839ed8d2a9664fb8e0d/requests/m2-door-door.json"
+        }
+      },
+      "published_at": "2026-12-06T22:26:30Z",
+      "ref_object": "45ee6b6a5fa618deb7debdc6a9c072e8ad197b8c",
+      "release": "https://github.com/theonlypal/generative-binding-condition-gbc-1/releases/tag/v1.0.0",
+      "release_assets": {
+        "PUBLICATION_RECEIPT.json": {
+          "bytes": 506,
+          "github_digest": "sha256:4218a59ba32ee948028ef6f10e38e035de37696839e96640d32b7ecd63a3cdd3"
+        },
+        "SHA256SUMS.txt": {
+          "bytes": 99,
+          "github_digest": "sha256:da2c5132594a3c70e086013c1c0dbb06e4c866e6fc26f1f4125002dc4bd69326"
+        },
+        "gbc-1-v1.0.0-preregistration.zip": {
+          "bytes": 1331558,
+          "github_digest": "sha256:bdc67dc186849c83aa6ff841ad68fba9f0a8f486b1aebaab0107bf99f067799c"
+        }
+      },
+      "repository": "https://github.com/theonlypal/generative-binding-condition-gbc-1",
+      "tag": "v1.0.0"
+    },
+    "generative-binding-condition-gbc-1-results": {
+      "commit": "dee52393660e22f05dfaaa79d87f11821735c93e",
+      "files": {
+        "SHA256SUMS": {
+          "bytes": 410,
+          "sha256": "004fa034837d2c0726ddc3fd5a50f7e73180be3c848b214383091d7be28b1002",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results/blob/dee52393660e22f05dfaaa79d87f11821735c93e/SHA256SUMS"
+        },
+        "analysis.json": {
+          "bytes": 234845,
+          "sha256": "7d58bd63c676016d9433a230d2ea227b7a069d30c4473fecd018fc38e6014120",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results/blob/dee52393660e22f05dfaaa79d87f11821735c93e/analysis.json"
+        },
+        "cells.csv": {
+          "bytes": 8530,
+          "sha256": "258a7694e73adc7b073f8a64a74a3447953a4c48bc799e2e4d838305c8666574",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results/blob/dee52393660e22f05dfaaa79d87f11821735c93e/cells.csv"
+        },
+        "gbc-1-raw-evidence.zip": {
+          "bytes": 6630727,
+          "sha256": "93055efe97217ca34c41b20b67d8a1b00fdf0891ac7743b925db05472cbc42a8",
+          "url": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results/blob/dee52393660e22f05dfaaa79d87f11821735c93e/gbc-1-raw-evidence.zip"
+        }
+      },
+      "published_at": "2026-12-06T23:25:47Z",
+      "ref_object": "fe6b2473c1db35fbeecfa3ecf86a2db60be2f324",
+      "release": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results/releases/tag/v1.0.0",
+      "release_assets": {
+        "EVIDENCE_SHA256SUMS": {
+          "bytes": 1096919,
+          "github_digest": "sha256:ebbe7c084c7228b5dbf007837c1296a211e5a1f3a3f12da1f414b47fe95b6c9a"
+        },
+        "SHA256SUMS": {
+          "bytes": 410,
+          "github_digest": "sha256:004fa034837d2c0726ddc3fd5a50f7e73180be3c848b214383091d7be28b1002"
+        },
+        "analysis.json": {
+          "bytes": 234845,
+          "github_digest": "sha256:7d58bd63c676016d9433a230d2ea227b7a069d30c4473fecd018fc38e6014120"
+        },
+        "cells.csv": {
+          "bytes": 8530,
+          "github_digest": "sha256:258a7694e73adc7b073f8a64a74a3447953a4c48bc799e2e4d838305c8666574"
+        },
+        "gbc-1-raw-evidence.zip": {
+          "bytes": 6630727,
+          "github_digest": "sha256:93055efe97217ca34c41b20b67d8a1b00fdf0891ac7743b925db05472cbc42a8"
+        },
+        "trials.jsonl": {
+          "bytes": 3173193,
+          "github_digest": "sha256:bdb6749f37c5221bff64c1bc34f53e7f81aae3064708b8f70b0a3cabba9b1ba4"
+        }
+      },
+      "repository": "https://github.com/theonlypal/generative-binding-condition-gbc-1-results",
+      "tag": "v1.0.0"
+    },
+    "gpt-5.2-shrt-cross-script-replication": {
+      "commit": "ad563eeea8fb18255d76e494a05f394d189282e5",
+      "files": {
+        "README.md": {
+          "bytes": 4992,
+          "sha256": "549b8315cf467580b7f247a34d38227b39fc66836780471abb83dbf30a916ee0",
+          "url": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/blob/ad563eeea8fb18255d76e494a05f394d189282e5/README.md"
+        },
+        "analysis/primary_results.json": {
+          "bytes": 3707,
+          "sha256": "705abeaa5f7983ae64fe01bd2e6642e0aa378932b2f3f11f16bde16aa98ad2f8",
+          "url": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/blob/ad563eeea8fb18255d76e494a05f394d189282e5/analysis/primary_results.json"
+        },
+        "analysis/tables/primary_summary.csv": {
+          "bytes": 138,
+          "sha256": "addf0b29fd2a8da9b08a9e8dcf8e1dcf8bec782c36a57ca97b9135f98616ef4e",
+          "url": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/blob/ad563eeea8fb18255d76e494a05f394d189282e5/analysis/tables/primary_summary.csv"
+        },
+        "evidence/study/prompts.json": {
+          "bytes": 12219,
+          "sha256": "b42a86ed974a94b796c49235706db79f6f916ec81d2fecec7baa9c9c85c156b6",
+          "url": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/blob/ad563eeea8fb18255d76e494a05f394d189282e5/evidence/study/prompts.json"
+        }
+      },
+      "published_at": "2026-09-19T05:07:55Z",
+      "ref_object": "3fdd2b0c38104794f195cf59d6c652c6c29593c0",
+      "release": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication/releases/tag/v1.1-artifact",
+      "release_assets": {
+        "Cross_Model_Replication_of_Prompt_Conditioned_Arabic_Hebrew_Hybrid_Artifact_Formation_in_GPT_5_2_and_GPT_5_4.pdf": {
+          "bytes": 157341,
+          "github_digest": "sha256:2d7c005c0a374783d24bfdf871da21f23e27d5298f3c030c1586d66b339a56b7"
+        },
+        "MANIFEST.json": {
+          "bytes": 2131903,
+          "github_digest": "sha256:09bd26b2f633edc76deafef83cdb728367e491e96fa7d5536980e95b0694618d"
+        },
+        "gpt-5.2-shrt-cross-script-replication-v1.1-artifact.zip": {
+          "bytes": 54382457,
+          "github_digest": "sha256:036510e21140c76f93194738f2729c7f43263d6c76168449b95d636c904b086a"
+        },
+        "gpt-5.2-shrt-cross-script-replication-v1.1-artifact.zip.sha256": {
+          "bytes": 122,
+          "github_digest": "sha256:a6aa286ab1fa321393a610e694789076427a8c816e91a785e29dd153919801f7"
+        }
+      },
+      "repository": "https://github.com/theonlypal/gpt-5.2-shrt-cross-script-replication",
+      "tag": "v1.1-artifact"
+    },
+    "gpt-5.4-shrt-cross-script-evidence": {
+      "commit": "76442445abc39d7b4224ad89d4ae5fa5dafc0e39",
+      "files": {
+        "analysis/claim_ledger.csv": {
+          "bytes": 5378,
+          "sha256": "01d3cd792bdef15ea6731c3e2751a9f4bffbecefd7bacd5d87918576b58b5808",
+          "url": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/blob/76442445abc39d7b4224ad89d4ae5fa5dafc0e39/analysis/claim_ledger.csv"
+        },
+        "analysis/primary_results.json": {
+          "bytes": 2585,
+          "sha256": "3a5bee3dae5f56387e388e500307103423b9b8058ccd697ea73b5f802d529e2b",
+          "url": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/blob/76442445abc39d7b4224ad89d4ae5fa5dafc0e39/analysis/primary_results.json"
+        },
+        "evidence/study/prompts.json": {
+          "bytes": 12219,
+          "sha256": "b42a86ed974a94b796c49235706db79f6f916ec81d2fecec7baa9c9c85c156b6",
+          "url": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/blob/76442445abc39d7b4224ad89d4ae5fa5dafc0e39/evidence/study/prompts.json"
+        },
+        "evidence_core.py": {
+          "bytes": 6398,
+          "sha256": "6691b0f2631eed35c787efe272d472b7c4564aaefc87ca479e632f8924a795f1",
+          "url": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/blob/76442445abc39d7b4224ad89d4ae5fa5dafc0e39/evidence_core.py"
+        }
+      },
+      "published_at": "2026-08-05T01:00:54Z",
+      "ref_object": "502cddb4b2c648cc9b270bb9e1e289a1d13681df",
+      "release": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence/releases/tag/v1.0-paper-final",
+      "release_assets": {
+        "Prompt_Conditioned_Arabic_Hebrew_Hybrid_Artifact_Formation_in_GPT_5_4.pdf": {
+          "bytes": 274387,
+          "github_digest": "sha256:6429d6ece72ee6e32a91847d7d0f8e3d97c3412087d19df89e63e7fc0f3e5841"
+        },
+        "Prompt_Conditioned_Arabic_Hebrew_Hybrid_Artifact_Formation_in_GPT_5_4.tex": {
+          "bytes": 33778,
+          "github_digest": "sha256:71942e6c647ab6ca41a375dc011aacdcbaff94977398d67c877c3963e837ba06"
+        },
+        "claim_ledger.csv": {
+          "bytes": 5378,
+          "github_digest": "sha256:01d3cd792bdef15ea6731c3e2751a9f4bffbecefd7bacd5d87918576b58b5808"
+        },
+        "final_paper_verification.json": {
+          "bytes": 5242,
+          "github_digest": "sha256:eaba0d1bc1723c44bfc4b1ba33a9eebf7a99577d46d33bd71d8b51f5d3fcc932"
+        },
+        "gpt-5.4-shrt-cross-script-evidence-v1.0-paper-final.zip": {
+          "bytes": 57021386,
+          "github_digest": "sha256:0bdb3cefe0c4c13d76d975ebd94fd9ee06dedfdb40ed706fb7fc670dc160c0ca"
+        },
+        "gpt-5.4-shrt-paper-final-release-manifest.json": {
+          "bytes": 1463,
+          "github_digest": "sha256:2e558f6b255300bcd769150501547ec7ccad42d2868b05ec664cf1f32c525abb"
+        },
+        "unicode_render_inventory.json": {
+          "bytes": 11916,
+          "github_digest": "sha256:64fff35b96e6e2c95bc02084c8c38600189886d2e7528bdf98cc36d87899c8f2"
+        },
+        "vector_asset_manifest.json": {
+          "bytes": 15800,
+          "github_digest": "sha256:5c3ca3cc0975886dd2f9e49c620a33b164246b665bc62bd551ae7c521eaf136b"
+        }
+      },
+      "repository": "https://github.com/theonlypal/gpt-5.4-shrt-cross-script-evidence",
+      "tag": "v1.0-paper-final"
+    },
+    "root-matrix-cross-protocol-results": {
+      "commit": "8c7843438256d73b9ca694d05c8da29428590b7c",
+      "files": {
+        "README.md": {
+          "bytes": 12629,
+          "sha256": "2aa163a7f2cf240237d70a475ea93eeacc1242317dd8364020bed350a1adcbc7",
+          "url": "https://github.com/theonlypal/root-matrix-cross-protocol-results/blob/8c7843438256d73b9ca694d05c8da29428590b7c/README.md"
+        },
+        "protocol/classification_helpers.py": {
+          "bytes": 1228,
+          "sha256": "aaecd58dcbd88d7638f4eda370219893d87b2c471f57ea26eff5b76d568b837b",
+          "url": "https://github.com/theonlypal/root-matrix-cross-protocol-results/blob/8c7843438256d73b9ca694d05c8da29428590b7c/protocol/classification_helpers.py"
+        },
+        "results.json": {
+          "bytes": 42267,
+          "sha256": "7b9e5a331934cf1d3ae4b037a6760eaab9b3ce3d367f327a892da0c2bc4662d3",
+          "url": "https://github.com/theonlypal/root-matrix-cross-protocol-results/blob/8c7843438256d73b9ca694d05c8da29428590b7c/results.json"
+        }
+      },
+      "published_at": "2026-11-21T23:08:06Z",
+      "ref_object": "6685d72754ca16f8793e604143d90c2878f7ba10",
+      "release": "https://github.com/theonlypal/root-matrix-cross-protocol-results/releases/tag/v1.0.0",
+      "release_assets": {
+        "root-matrix-cross-protocol-results-v1.0.0.tar.gz": {
+          "bytes": 3014135,
+          "github_digest": "sha256:6ae60bcf7440814bf46bc93b0404b4ab3b01047d216945f69085f36fc34d883e"
+        },
+        "root-matrix-cross-protocol-results-v1.0.0.tar.gz.sha256": {
+          "bytes": 115,
+          "github_digest": "sha256:3d25dc0dd41b936d70f070656427fc92a3573c66265ed4e02324d22217b0f2e8"
+        }
+      },
+      "repository": "https://github.com/theonlypal/root-matrix-cross-protocol-results",
+      "tag": "v1.0.0"
+    },
+    "shart-identity-condition-continuation": {
+      "commit": "289301f49c5e3087735825ced4adacaa34633153",
+      "files": {
+        "README.md": {
+          "bytes": 5270,
+          "sha256": "f10ee5e669be4c06e0209aec1bf8bb5218548db42eaab5956da569426cce7347",
+          "url": "https://github.com/theonlypal/shart-identity-condition-continuation/blob/289301f49c5e3087735825ced4adacaa34633153/README.md"
+        },
+        "prompt-manifest.json": {
+          "bytes": 22316,
+          "sha256": "809c7667866858a783ba6007ae64bd29e4a12128da6176bd6fc86cdb996c65a0",
+          "url": "https://github.com/theonlypal/shart-identity-condition-continuation/blob/289301f49c5e3087735825ced4adacaa34633153/prompt-manifest.json"
+        },
+        "unicode-manifest.json": {
+          "bytes": 5737,
+          "sha256": "5c0440d5570fefca64a65e83bd3d1d28874578ec47a499480f784b1ea1f5aaea",
+          "url": "https://github.com/theonlypal/shart-identity-condition-continuation/blob/289301f49c5e3087735825ced4adacaa34633153/unicode-manifest.json"
+        },
+        "verification/independent_verification.json": {
+          "bytes": 119264,
+          "sha256": "669a2ac4898ca6b15ac63f9662aea3bcdf7cc0c5c274114732e6b4f69ee020e0",
+          "url": "https://github.com/theonlypal/shart-identity-condition-continuation/blob/289301f49c5e3087735825ced4adacaa34633153/verification/independent_verification.json"
+        }
+      },
+      "published_at": "2026-11-07T20:43:39Z",
+      "ref_object": "107b958b57c92b0b929a4456cb766e2e76a51b88",
+      "release": "https://github.com/theonlypal/shart-identity-condition-continuation/releases/tag/v1.0.0",
+      "release_assets": {
+        "RELEASE_SHA256SUMS": {
+          "bytes": 811,
+          "github_digest": "sha256:bb3a8d8976847a13d38eca43b31f155c972a0fe0dde9d548a715aaf1d5f364e1"
+        },
+        "SHA256SUMS": {
+          "bytes": 5939283,
+          "github_digest": "sha256:1a83c8dc97f14a241aed806a46ee95badf2b0e66242fe597c6854e00acdb5ac7"
+        },
+        "Void_Synthesis_Shart.pdf": {
+          "bytes": 28074408,
+          "github_digest": "sha256:432ccd53a4365b734245f05a99a043e74570b1ea5f4390476b5ee66ffe1bf1e6"
+        },
+        "evidence.zip": {
+          "bytes": 19657836,
+          "github_digest": "sha256:8a1d3fc6b88e3ce9f4f6ff117055ddb3130f0945bdaf1f16ff2d4806d5030647"
+        },
+        "independent_verification.json": {
+          "bytes": 119264,
+          "github_digest": "sha256:669a2ac4898ca6b15ac63f9662aea3bcdf7cc0c5c274114732e6b4f69ee020e0"
+        },
+        "layout_verification.json": {
+          "bytes": 2894,
+          "github_digest": "sha256:8237bfdeb59b0063b06d08594375a29178390bd8d89851b0e3c1a40ad532e031"
+        },
+        "link_check.json": {
+          "bytes": 11006,
+          "github_digest": "sha256:edf132ac579f33f8b87574db83f3cb52695d525b5c696e0ff6a9af934c741e7a"
+        },
+        "manuscript_review.json": {
+          "bytes": 2475,
+          "github_digest": "sha256:acf4b6aa386dd5c7c40a4cb36852f795a4d9d72e8b04ef8ea2d25e5e4fd5dce9"
+        },
+        "opus_study_audit.json": {
+          "bytes": 27214,
+          "github_digest": "sha256:e795121073d4dce5ede042bc645cd1732f06a392ec3661244a91120d0022c51e"
+        },
+        "shart-identity-condition-continuation-v1.0.0.tar.gz": {
+          "bytes": 78800418,
+          "github_digest": "sha256:30081f6fc572b71295610c99f8aebc20354768b4d8009b61dac76718ae3b0a20"
+        }
+      },
+      "repository": "https://github.com/theonlypal/shart-identity-condition-continuation",
+      "tag": "v1.0.0"
+    }
+  }
+}

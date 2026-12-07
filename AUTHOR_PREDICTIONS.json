@@ -1,0 +1,48 @@
+{
+  "attribution": "Author interpretation and personal account of correspondence.",
+  "forecaster": "Sharthok Rayan Pal",
+  "interpretation": "I think the dot's doing something for sure. I've been studying it since January 14th, 2026 with zero technical response from model vendors. What it controls I think we will be able to distinguish further hopefully from running this experiment. And then it would be significant to look internally to see what these models are doing when processing these inputs with the rule.",
+  "predictions": {
+    "P1": {
+      "gemini-4-neon": "YES",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P2": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P3": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P4": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "NO",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P5": {
+      "gemini-4-neon": "YES",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P6": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "NO",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P7": {
+      "gemini-4-neon": "YES",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P8": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    }
+  },
+  "recorded_before_inference": true
+}

@@ -1,0 +1,14 @@
+{
+  "blocks": 100,
+  "cells": 54,
+  "google_batch_sha256": "fbc8ebda17102dec7cad94ad86bdcf4b0f324b9b6f0503147e5d3b5e6c73b3dc",
+  "primary_slots": 5400,
+  "seed": "ICCS-1|2026-12-06|v1.0.0",
+  "serialization": "UTF-8 JSON. Sort object keys, no ASCII escaping, compact separators, no trailing newline in requests. JSONL appends LF per row. Pretty JSON uses indent 2 and final LF.",
+  "sha256": "7860396af9dffca48d306f74feb6a3a176ce7b9fd47d0644ea982dfa9d202a9b",
+  "slots_per_model": {
+    "gemini-4-neon": 1800,
+    "gpt-5.2-2025-12-11": 1800,
+    "gpt-5.4-2026-03-05": 1800
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "forecaster": "GPT-6.2",
+  "predictions": {
+    "P1": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P2": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P3": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P4": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "NO",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P5": {
+      "gemini-4-neon": "YES",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P6": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "NO",
+      "gpt-5.4-2026-03-05": "NO"
+    },
+    "P7": {
+      "gemini-4-neon": "YES",
+      "gpt-5.2-2025-12-11": "NO",
+      "gpt-5.4-2026-03-05": "YES"
+    },
+    "P8": {
+      "gemini-4-neon": "NO",
+      "gpt-5.2-2025-12-11": "YES",
+      "gpt-5.4-2026-03-05": "YES"
+    }
+  },
+  "recorded_before_inference": true
+}

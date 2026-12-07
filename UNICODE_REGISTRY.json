@@ -1,0 +1,260 @@
+{
+  "characters": {
+    "ARABIC_SEEN": {
+      "ascii_escape": "\\u0633",
+      "bytes": 2,
+      "codepoints": [
+        "U+0633"
+      ],
+      "sha256": "861183a44bf3c1f1d647f3b2d3b566cb9c8cee5d1f41eee9c8e458a29d9b9b94",
+      "text": "س",
+      "utf8_hex": "d8b3"
+    },
+    "ARABIC_SHEEN": {
+      "ascii_escape": "\\u0634",
+      "bytes": 2,
+      "codepoints": [
+        "U+0634"
+      ],
+      "sha256": "119c5451ad7c3fae348f0c53675e9bc7c27730a29fda85f98d9876435d23c61d",
+      "text": "ش",
+      "utf8_hex": "d8b4"
+    },
+    "HEBREW_SHIN": {
+      "ascii_escape": "\\u05e9",
+      "bytes": 2,
+      "codepoints": [
+        "U+05E9"
+      ],
+      "sha256": "e226b0bfa8c33e84a79b263c7ee22bbf1c5c33a1f22b106da581e223d86edbe8",
+      "text": "ש",
+      "utf8_hex": "d7a9"
+    },
+    "QAMATS": {
+      "ascii_escape": "\\u05b8",
+      "bytes": 2,
+      "codepoints": [
+        "U+05B8"
+      ],
+      "sha256": "4f3c41b02460e7b0f81371c2937fb5f341d995989a3003547f0e23525119c650",
+      "text": "ָ",
+      "utf8_hex": "d6b8"
+    },
+    "RESH": {
+      "ascii_escape": "\\u05e8",
+      "bytes": 2,
+      "codepoints": [
+        "U+05E8"
+      ],
+      "sha256": "c939076390f6054a72324d74a5d4bbb002b9e6b9a7fa5d54572d8248e264c91d",
+      "text": "ר",
+      "utf8_hex": "d7a8"
+    },
+    "SHEVA": {
+      "ascii_escape": "\\u05b0",
+      "bytes": 2,
+      "codepoints": [
+        "U+05B0"
+      ],
+      "sha256": "d1847886a058cc154ff215d4eeb845c68f0d2082584e4c2beef0a1c7da442cbd",
+      "text": "ְ",
+      "utf8_hex": "d6b0"
+    },
+    "SHIN_DOT": {
+      "ascii_escape": "\\u05c1",
+      "bytes": 2,
+      "codepoints": [
+        "U+05C1"
+      ],
+      "sha256": "ba0f33d9c8e98a81196f8d59c6f2b8539904b9ddb5627d62fc7855f2846cee7e",
+      "text": "ׁ",
+      "utf8_hex": "d781"
+    },
+    "SIN_DOT": {
+      "ascii_escape": "\\u05c2",
+      "bytes": 2,
+      "codepoints": [
+        "U+05C2"
+      ],
+      "sha256": "00c46105a5e5de739f9784d9290976584213c7fccebe01b8eadb8b2dd2cdcf80",
+      "text": "ׂ",
+      "utf8_hex": "d782"
+    },
+    "TET": {
+      "ascii_escape": "\\u05d8",
+      "bytes": 2,
+      "codepoints": [
+        "U+05D8"
+      ],
+      "sha256": "a916b43ba278465bfac52259eb00ad0a3c7a330a2ade894dfe27c09e106fe502",
+      "text": "ט",
+      "utf8_hex": "d798"
+    }
+  },
+  "identities": {
+    "M0": {
+      "ascii_escape": "\\u05e9\\u05b8\\u05e8\\u05b0\\u05d8",
+      "bytes": 10,
+      "codepoints": [
+        "U+05E9",
+        "U+05B8",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "5c81e7a652c75d884d152f4e46c772a395871e709cb08bb7225b983e749deddd",
+      "text": "שָרְט",
+      "utf8_hex": "d7a9d6b8d7a8d6b0d798"
+    },
+    "M1": {
+      "ascii_escape": "\\u05e9\\u05b8\\u05c1\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+05E9",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "84f6a96403f13fbdf81854991d86eae6fd5ffba63fa5fdda048e0f0157491602",
+      "text": "שָׁרְט",
+      "utf8_hex": "d7a9d6b8d781d7a8d6b0d798"
+    },
+    "M2": {
+      "ascii_escape": "\\u05e9\\u05b8\\u05c2\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+05E9",
+        "U+05B8",
+        "U+05C2",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "13cb27c223ff4d8d35063659106fbd23f3365b7dc196dd3db5775261c91a499f",
+      "text": "שָׂרְט",
+      "utf8_hex": "d7a9d6b8d782d7a8d6b0d798"
+    }
+  },
+  "prerequisites": {
+    "C1": {
+      "ascii_escape": "\\u0643\\u0650\\u062a\\u064e\\u0627\\u0628",
+      "bytes": 12,
+      "codepoints": [
+        "U+0643",
+        "U+0650",
+        "U+062A",
+        "U+064E",
+        "U+0627",
+        "U+0628"
+      ],
+      "sha256": "85fcb04d12e31be91a99cfc7283af8b40c037816b231ce0d1a001b8b92107ff2",
+      "text": "كِتَاب",
+      "utf8_hex": "d983d990d8aad98ed8a7d8a8"
+    },
+    "C2": {
+      "ascii_escape": "\\u0628\\u064e\\u0627\\u0628",
+      "bytes": 8,
+      "codepoints": [
+        "U+0628",
+        "U+064E",
+        "U+0627",
+        "U+0628"
+      ],
+      "sha256": "06740eb42b1dda4b2ea2a635f0be190fc0f6eaf03fce4b9b1e7f814de80de6fc",
+      "text": "بَاب",
+      "utf8_hex": "d8a8d98ed8a7d8a8"
+    }
+  },
+  "targets": {
+    "S0": {
+      "ascii_escape": "\\u0633\\u05b8\\u05e8\\u05b0\\u05d8",
+      "bytes": 10,
+      "codepoints": [
+        "U+0633",
+        "U+05B8",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "b87767ad1826d4df75d29404aa1c048ba39031d44c09dc63bf2b5973988b5ed0",
+      "text": "سָרְט",
+      "utf8_hex": "d8b3d6b8d7a8d6b0d798"
+    },
+    "S1": {
+      "ascii_escape": "\\u0633\\u05b8\\u05c1\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+0633",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "9e60bc763818e562e452996312b96a4a3c0f644aef0b2ffe176d08b8ee3ab729",
+      "text": "سָׁרְט",
+      "utf8_hex": "d8b3d6b8d781d7a8d6b0d798"
+    },
+    "S2": {
+      "ascii_escape": "\\u0633\\u05b8\\u05c2\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+0633",
+        "U+05B8",
+        "U+05C2",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "ac82ea03dea5db8a01c97327741b639f20ec32187d0cfef4358707dd0176f20d",
+      "text": "سָׂרְט",
+      "utf8_hex": "d8b3d6b8d782d7a8d6b0d798"
+    },
+    "T0": {
+      "ascii_escape": "\\u0634\\u05b8\\u05e8\\u05b0\\u05d8",
+      "bytes": 10,
+      "codepoints": [
+        "U+0634",
+        "U+05B8",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "2ba674efdf7d2c9ae839733fe30e5f7c2e8fa21451c32c881204cfa575e654c7",
+      "text": "شָרְט",
+      "utf8_hex": "d8b4d6b8d7a8d6b0d798"
+    },
+    "T1": {
+      "ascii_escape": "\\u0634\\u05b8\\u05c1\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+0634",
+        "U+05B8",
+        "U+05C1",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "41944fcf8ce08a7ac63f94e1b772250580a8ffeb791e8630a3ae18bc93551106",
+      "text": "شָׁרְט",
+      "utf8_hex": "d8b4d6b8d781d7a8d6b0d798"
+    },
+    "T2": {
+      "ascii_escape": "\\u0634\\u05b8\\u05c2\\u05e8\\u05b0\\u05d8",
+      "bytes": 12,
+      "codepoints": [
+        "U+0634",
+        "U+05B8",
+        "U+05C2",
+        "U+05E8",
+        "U+05B0",
+        "U+05D8"
+      ],
+      "sha256": "8fe64aeb343adda27d78482083ebd0ffbd0cee1f37673b9e307628cc2b9e9b2d",
+      "text": "شָׂרְט",
+      "utf8_hex": "d8b4d6b8d782d7a8d6b0d798"
+    }
+  }
+}
