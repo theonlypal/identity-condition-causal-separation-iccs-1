@@ -1,0 +1,13 @@
+cff-version: "1.2.0"
+message: "Please cite the Zenodo record for this preregistration."
+type: software
+title: "ICCS-1 · Identity–Condition Causal Separation"
+authors:
+  - family-names: Pal
+    given-names: Rayan
+version: "v1.0.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24912470"
+url: "https://doi.org/10.5281/zenodo.24912470"
+repository-code: "https://github.com/theonlypal/identity-condition-causal-separation-iccs-1"
+commit: "795b9ba56a613a5b6c552ad2f583d66b02fc8cb5"
